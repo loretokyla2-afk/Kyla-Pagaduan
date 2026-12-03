@@ -1,10 +1,8 @@
-name = "kyla's school information and management system"
+name = "kyla-pagaduan"
 main = "index.js"
-compatibility_date = "2024-01-01"
+compatibility_date = "2025-01-01"
 
-"d1_databases": [{
-    "binding": "DB",
-    "database_name": "'-school",
-    "database_id": "32f8d6ce-34a7-4d00-8cf4-4714bacd6a42"
- }]
-    
+[[d1_databases]]
+binding = "DB"
+database_name = "kyla-school-db"
+database_id = "92b44fa6-aa53-4ba0-bbc7-c7f0a6196219"
